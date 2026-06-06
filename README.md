@@ -1,4 +1,4 @@
-# WooSense for WooCommerce
+# WooSense Mobile App for WooCommerce
 
 WooSense is a mobile dashboard for WooCommerce store owners.
 
